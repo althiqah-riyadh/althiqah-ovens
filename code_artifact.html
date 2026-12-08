@@ -1,0 +1,1392 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>شركة الثقة والأمانة لصيانة أفران الغاز والكهرباء بالرياض | 0561408064</title>
+  <meta name="description" content="شركة الثقة والأمانة لصيانة أفران الغاز والكهرباء بالرياض - فحص تسريبات الغاز إلكترونياً، تنظيف الشعلات، قطع غيار أصلية بالضمان، خدمة منزلية فورية في جميع أحياء الرياض 0561408064." />
+  
+  <!-- Google Fonts: Cairo & Tajawal -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+            tajawal: ['Tajawal', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#070B14',
+            slateCard: '#0F172A',
+            gasBlue: '#0EA5E9',
+            gasCyan: '#38BDF8',
+            flameOrange: '#F97316',
+            flameAmber: '#FB923C',
+          },
+          animation: {
+            'marquee': 'marquee 28s linear infinite',
+            'float': 'float 6s ease-in-out infinite',
+            'pulse-slow': 'pulse 3.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+          },
+          keyframes: {
+            marquee: {
+              '0%': { transform: 'translateX(0%)' },
+              '100%': { transform: 'translateX(50%)' },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-12px)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    * {
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+    }
+
+    body {
+      background-color: #070B14;
+      color: #F8FAFC;
+      overflow-x: hidden;
+    }
+
+    /* Engineering Grid Background */
+    .bg-engineering-grid {
+      background-size: 48px 48px;
+      background-image: 
+        linear-gradient(to right, rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
+    }
+
+    /* Glassmorphic Card */
+    .glass-card {
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(56, 189, 248, 0.16);
+      box-shadow: 0 20px 50px -15px rgba(0, 0, 0, 0.65);
+    }
+
+    /* 3D Spotlight Tilt Card */
+    .spotlight-card {
+      position: relative;
+      overflow: hidden;
+      transform-style: preserve-3d;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .spotlight-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        450px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+        rgba(56, 189, 248, 0.16),
+        transparent 60%
+      );
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .spotlight-card:hover::before {
+      opacity: 1;
+    }
+
+    .spotlight-card:hover {
+      border-color: rgba(56, 189, 248, 0.45);
+      box-shadow: 0 25px 60px -15px rgba(14, 165, 233, 0.22);
+    }
+
+    /* Realistic Gas Flame Flicker Keyframes */
+    @keyframes flameFlickerBlue {
+      0%, 100% {
+        transform: scaleY(1) scaleX(1) skewX(0deg);
+        opacity: 0.95;
+      }
+      25% {
+        transform: scaleY(1.08) scaleX(0.95) skewX(-2deg);
+        opacity: 1;
+      }
+      50% {
+        transform: scaleY(0.94) scaleX(1.04) skewX(1.5deg);
+        opacity: 0.9;
+      }
+      75% {
+        transform: scaleY(1.05) scaleX(0.97) skewX(-1deg);
+        opacity: 1;
+      }
+    }
+
+    @keyframes flameFlickerYellow {
+      0%, 100% {
+        transform: scaleY(1) scaleX(1) skewX(0deg);
+        opacity: 0.85;
+      }
+      30% {
+        transform: scaleY(1.22) scaleX(0.88) skewX(6deg);
+        opacity: 0.95;
+      }
+      60% {
+        transform: scaleY(0.82) scaleX(1.12) skewX(-7deg);
+        opacity: 0.75;
+      }
+      85% {
+        transform: scaleY(1.15) scaleX(0.92) skewX(4deg);
+        opacity: 0.9;
+      }
+    }
+
+    .flame-blue-anim {
+      transform-origin: bottom center;
+      animation: flameFlickerBlue 1.1s infinite ease-in-out;
+    }
+
+    .flame-yellow-anim {
+      transform-origin: bottom center;
+      animation: flameFlickerYellow 0.85s infinite ease-in-out;
+    }
+
+    /* Rising Ember / Gas Spark Particles */
+    @keyframes riseParticle {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 0;
+      }
+      20% {
+        opacity: 0.9;
+      }
+      100% {
+        transform: translateY(-90px) scale(0.2);
+        opacity: 0;
+      }
+    }
+
+    .particle {
+      animation: riseParticle 2.6s infinite ease-out;
+    }
+
+    /* Scroll Reveal Utility */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: all 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Pulse Ring for Floating Buttons */
+    @keyframes pulseRing {
+      0% {
+        transform: scale(0.95);
+        opacity: 0.75;
+      }
+      100% {
+        transform: scale(1.65);
+        opacity: 0;
+      }
+    }
+
+    .pulse-ring::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background: inherit;
+      z-index: -1;
+      animation: pulseRing 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 9px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #070B14;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #0EA5E9, #F97316);
+      border-radius: 9999px;
+    }
+
+    /* Pause marquee on hover */
+    .marquee-wrapper:hover .animate-marquee {
+      animation-play-state: paused;
+    }
+  </style>
+</head>
+<body class="bg-obsidian bg-engineering-grid text-slate-100 selection:bg-sky-500 selection:text-white">
+
+  <!-- Top Scroll Progress Bar -->
+  <div id="scroll-progress" class="fixed top-0 right-0 h-1 bg-gradient-to-l from-sky-400 via-cyan-300 to-orange-500 z-[70] transition-all duration-150 shadow-[0_0_12px_rgba(56,189,248,0.85)]" style="width: 0%;"></div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed top-20 left-1/2 -translate-x-1/2 z-[80] pointer-events-none opacity-0 -translate-y-4 transition-all duration-300">
+    <div class="flex items-center gap-3 px-5 py-3 rounded-2xl bg-slate-900/95 border border-sky-400/40 shadow-2xl text-sm font-bold text-sky-300 backdrop-blur-xl">
+      <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
+      <span id="toast-message">تم نسخ تفاصيل الطلب بنجاح!</span>
+    </div>
+  </div>
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 border-b border-sky-500/10 bg-obsidian/80 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#hero" class="flex items-center gap-3 group">
+          <div class="relative w-11 h-11 rounded-2xl bg-gradient-to-br from-sky-500/20 to-orange-500/20 border border-sky-400/30 flex items-center justify-center shadow-[0_0_20px_rgba(14,165,233,0.25)] group-hover:scale-105 transition-transform">
+            <!-- Flame Shield SVG Icon -->
+            <svg class="w-6 h-6 text-sky-400 group-hover:text-orange-400 transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c1.5 2 2.5 3.5 2.5 5a2.5 2.5 0 01-5 0c0-1.5 1-3 2.5-5z" class="text-orange-400" stroke="currentColor"/>
+            </svg>
+          </div>
+          <div>
+            <span class="block text-lg sm:text-xl font-extrabold tracking-tight bg-gradient-to-l from-white via-sky-200 to-sky-400 bg-clip-text text-transparent">
+              الثقة والأمانة
+            </span>
+            <span class="block text-[11px] sm:text-xs text-slate-400 font-medium">
+              لصيانة أفران الغاز والكهرباء بالرياض
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-300">
+          <a href="#services" class="hover:text-sky-400 transition-colors">خدماتنا</a>
+          <a href="#smart-booking" class="hover:text-sky-400 transition-colors">تشخيص العطل والحجز</a>
+          <a href="#process" class="hover:text-sky-400 transition-colors">خطوات العمل</a>
+          <a href="#coverage" class="hover:text-sky-400 transition-colors">الماركات والأحياء</a>
+          <a href="#faq" class="hover:text-sky-400 transition-colors">الأسئلة الشائعة</a>
+        </nav>
+
+        <!-- Header CTAs -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="tel:+966561408064" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800/90 hover:bg-slate-800 border border-slate-700 hover:border-sky-400/50 text-sm font-bold text-white transition-all">
+            <svg class="w-4 h-4 text-orange-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+            </svg>
+            <span dir="ltr">056 140 8064</span>
+          </a>
+          <a href="https://wa.me/966561408064?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%AB%D9%82%D8%A9%20%D9%88%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%86%D8%A9%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D9%81%D8%B1%D9%86%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-l from-sky-500 to-cyan-400 hover:from-sky-400 hover:to-cyan-300 text-slate-950 font-extrabold text-sm shadow-[0_0_24px_rgba(14,165,233,0.45)] transition-all hover:scale-[1.02]">
+            <span>حجز واتساب</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" aria-label="القائمة" class="lg:hidden p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 hover:text-sky-400">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path id="menu-icon-path" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-slate-950/95 backdrop-blur-2xl border-b border-sky-500/20 px-4 pt-3 pb-6 space-y-3">
+      <a href="#services" class="mobile-link block py-2.5 px-3 rounded-xl hover:bg-slate-900 text-slate-200 font-semibold">خدماتنا المتخصصة</a>
+      <a href="#smart-booking" class="mobile-link block py-2.5 px-3 rounded-xl hover:bg-slate-900 text-slate-200 font-semibold">تشخيص العطل والحجز الفوري</a>
+      <a href="#process" class="mobile-link block py-2.5 px-3 rounded-xl hover:bg-slate-900 text-slate-200 font-semibold">خطوات الصيانة في منزلك</a>
+      <a href="#coverage" class="mobile-link block py-2.5 px-3 rounded-xl hover:bg-slate-900 text-slate-200 font-semibold">الماركات وأحياء الرياض</a>
+      <a href="#faq" class="mobile-link block py-2.5 px-3 rounded-xl hover:bg-slate-900 text-slate-200 font-semibold">الأسئلة الشائعة</a>
+      <div class="grid grid-cols-2 gap-3 pt-2">
+        <a href="tel:+966561408064" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-slate-800 border border-slate-700 text-white font-bold text-sm">
+          <span>اتصال مباشر</span>
+        </a>
+        <a href="https://wa.me/966561408064?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%AB%D9%82%D8%A9%20%D9%88%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%86%D8%A9%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D9%81%D8%B1%D9%86%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-sky-500 text-slate-950 font-extrabold text-sm">
+          <span>واتساب الآن</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 overflow-hidden">
+    <!-- Ambient Background Glows -->
+    <div class="absolute top-16 right-1/4 w-96 h-96 bg-sky-500/15 rounded-full blur-[130px] pointer-events-none"></div>
+    <div class="absolute bottom-10 left-1/4 w-80 h-80 bg-orange-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Hero Text & CTAs -->
+        <div class="lg:col-span-7 space-y-6 text-right">
+          <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-sky-500/10 border border-sky-400/25 text-sky-300 text-xs sm:text-sm font-bold shadow-[0_0_20px_rgba(14,165,233,0.15)]">
+            <span class="relative flex h-2.5 w-2.5">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-sky-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-sky-400"></span>
+            </span>
+            <span>خدمة منزلية فورية في جميع أحياء الرياض • وصول خلال 35 دقيقة</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-[3.35rem] font-black leading-[1.22] tracking-tight text-white">
+            صيانة أفران الغاز والكهرباء بالرياض.. 
+            <span class="bg-gradient-to-l from-sky-400 via-cyan-300 to-orange-400 bg-clip-text text-transparent">
+              أمان منزلك يبدأ بشعلة زرقاء مثالية
+            </span>
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+            في <strong class="text-white font-bold">شركة الثقة والأمانة</strong> نعيد لفرنك كفاءته كالجديد في نفس اليوم دون نقله من المنزل؛ فحص إلكتروني دقيق لتسريبات الغاز، تسليك وتنظيف الشعلات، وتركيب قطع غيار أصلية بضمان معتمد على يد فنيين متخصصين.
+          </p>
+
+          <!-- Key Trust Badges -->
+          <div class="flex flex-wrap items-center gap-3 sm:gap-5 pt-1 text-xs sm:text-sm text-slate-300 font-semibold">
+            <div class="flex items-center gap-2">
+              <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs">✓</span>
+              <span>كشف تسريب الغاز بأجهزة حديثة</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs">✓</span>
+              <span>قطع غيار أصلية بالضمان</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs">✓</span>
+              <span>جميع الماركات الإيطالية والأمريكية</span>
+            </div>
+          </div>
+
+          <!-- Dual High-Impact CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-3">
+            <a href="https://wa.me/966561408064?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%AB%D9%82%D8%A9%20%D9%88%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%86%D8%A9%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D9%81%D8%B1%D9%86%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6" target="_blank" rel="noopener" class="group relative inline-flex items-center justify-center gap-3 px-7 py-4 rounded-2xl bg-gradient-to-l from-sky-500 to-cyan-400 hover:from-sky-400 hover:to-cyan-300 text-slate-950 font-black text-base sm:text-lg shadow-[0_0_35px_rgba(14,165,233,0.45)] transition-all hover:-translate-y-0.5">
+              <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+              </svg>
+              <span>احجز عبر واتساب الآن (0561408064)</span>
+            </a>
+
+            <a href="tel:+966561408064" class="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-2xl bg-gradient-to-l from-orange-500/15 to-amber-500/10 hover:from-orange-500/25 hover:to-amber-500/20 border border-orange-500/40 text-orange-300 hover:text-white font-extrabold text-base sm:text-lg shadow-[0_0_25px_rgba(249,115,22,0.18)] transition-all hover:-translate-y-0.5">
+              <svg class="w-5 h-5 text-orange-400 animate-bounce" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+              </svg>
+              <span>اتصال طوارئ: <span dir="ltr">0561408064</span></span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive SVG Gas Burner & Flame Simulator -->
+        <div class="lg:col-span-5">
+          <div class="glass-card rounded-3xl p-6 sm:p-8 relative overflow-hidden border border-sky-400/25">
+            <!-- Top Status Pill -->
+            <div class="flex items-center justify-between gap-2 mb-5">
+              <span class="text-xs font-bold text-slate-400">محاكاة كفاءة الاحتراق</span>
+              <span id="flame-status-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold bg-sky-500/20 text-sky-300 border border-sky-400/30 transition-all">
+                <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+                <span id="flame-status-text">احتراق مثالي 100% — آمن</span>
+              </span>
+            </div>
+
+            <!-- Interactive SVG Burner Canvas -->
+            <div class="relative h-64 sm:h-72 rounded-2xl bg-slate-950/90 border border-slate-800/90 flex items-end justify-center overflow-hidden p-4">
+              <!-- Dynamic Ambient Glow Behind Flame -->
+              <div id="burner-ambient-glow" class="absolute bottom-8 w-56 h-40 rounded-full bg-sky-500/30 blur-3xl transition-colors duration-500"></div>
+
+              <!-- Rising Spark / Heat Particles -->
+              <div id="flame-particles" class="absolute inset-0 pointer-events-none">
+                <span class="particle absolute bottom-24 left-1/3 w-1.5 h-1.5 rounded-full bg-sky-300" style="animation-delay: 0s;"></span>
+                <span class="particle absolute bottom-28 left-1/2 w-1 h-1 rounded-full bg-cyan-200" style="animation-delay: 0.7s;"></span>
+                <span class="particle absolute bottom-24 right-1/3 w-1.5 h-1.5 rounded-full bg-sky-400" style="animation-delay: 1.4s;"></span>
+                <span class="particle absolute bottom-32 left-[45%] w-1 h-1 rounded-full bg-white" style="animation-delay: 2.1s;"></span>
+              </div>
+
+              <!-- Custom Engineering Gas Burner SVG -->
+              <svg viewBox="0 0 360 220" class="w-full max-w-[330px] h-auto relative z-10 overflow-visible">
+                <defs>
+                  <!-- Blue Flame Gradients -->
+                  <linearGradient id="blueFlameOuter" x1="0" y1="1" x2="0" y2="0">
+                    <stop offset="0%" stop-color="#0284C7" stop-opacity="0.95"/>
+                    <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.9"/>
+                    <stop offset="100%" stop-color="#E0F2FE" stop-opacity="0"/>
+                  </linearGradient>
+                  <linearGradient id="blueFlameInner" x1="0" y1="1" x2="0" y2="0">
+                    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+                    <stop offset="60%" stop-color="#7DD3FC" stop-opacity="0.85"/>
+                    <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+                  </linearGradient>
+
+                  <!-- Yellow / Weak Flame Gradients -->
+                  <linearGradient id="yellowFlameOuter" x1="0" y1="1" x2="0" y2="0">
+                    <stop offset="0%" stop-color="#EA580C" stop-opacity="0.9"/>
+                    <stop offset="55%" stop-color="#FACC15" stop-opacity="0.88"/>
+                    <stop offset="100%" stop-color="#FEF08A" stop-opacity="0"/>
+                  </linearGradient>
+                  <linearGradient id="yellowFlameInner" x1="0" y1="1" x2="0" y2="0">
+                    <stop offset="0%" stop-color="#FEF9C3" stop-opacity="0.9"/>
+                    <stop offset="70%" stop-color="#FB923C" stop-opacity="0.7"/>
+                    <stop offset="100%" stop-color="#EF4444" stop-opacity="0"/>
+                  </linearGradient>
+
+                  <!-- Metallic Burner Body Gradient -->
+                  <linearGradient id="metalGrad" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#1E293B"/>
+                    <stop offset="30%" stop-color="#475569"/>
+                    <stop offset="50%" stop-color="#94A3B8"/>
+                    <stop offset="70%" stop-color="#334155"/>
+                    <stop offset="100%" stop-color="#0F172A"/>
+                  </linearGradient>
+                </defs>
+
+                <!-- FLAMES GROUP (Dynamic Jets) -->
+                <g id="flames-group">
+                  <!-- Left Outer Jet -->
+                  <g class="flame-jet flame-blue-anim" style="animation-delay: 0.05s;">
+                    <path d="M92 146 C80 120, 74 96, 86 78 C96 96, 102 120, 102 146 Z" fill="url(#blueFlameOuter)" class="flame-outer-path"/>
+                    <path d="M94 146 C87 128, 84 112, 89 98 C95 112, 99 128, 99 146 Z" fill="url(#blueFlameInner)" class="flame-inner-path"/>
+                  </g>
+                  <!-- Mid-Left Jet -->
+                  <g class="flame-jet flame-blue-anim" style="animation-delay: 0.2s;">
+                    <path d="M126 144 C118 112, 118 82, 130 62 C141 82, 143 112, 138 144 Z" fill="url(#blueFlameOuter)" class="flame-outer-path"/>
+                    <path d="M129 144 C124 122, 124 100, 131 86 C137 100, 138 122, 135 144 Z" fill="url(#blueFlameInner)" class="flame-inner-path"/>
+                  </g>
+                  <!-- Center Crown Jet -->
+                  <g class="flame-jet flame-blue-anim" style="animation-delay: 0.1s;">
+                    <path d="M168 143 C164 106, 168 70, 180 48 C192 70, 196 106, 192 143 Z" fill="url(#blueFlameOuter)" class="flame-outer-path"/>
+                    <path d="M172 143 C170 116, 173 92, 180 76 C187 92, 190 116, 188 143 Z" fill="url(#blueFlameInner)" class="flame-inner-path"/>
+                  </g>
+                  <!-- Mid-Right Jet -->
+                  <g class="flame-jet flame-blue-anim" style="animation-delay: 0.35s;">
+                    <path d="M222 144 C217 112, 219 82, 230 62 C242 82, 242 112, 234 144 Z" fill="url(#blueFlameOuter)" class="flame-outer-path"/>
+                    <path d="M225 144 C222 122, 223 100, 229 86 C236 100, 236 122, 231 144 Z" fill="url(#blueFlameInner)" class="flame-inner-path"/>
+                  </g>
+                  <!-- Right Outer Jet -->
+                  <g class="flame-jet flame-blue-anim" style="animation-delay: 0.15s;">
+                    <path d="M258 146 C258 120, 264 96, 274 78 C286 96, 280 120, 268 146 Z" fill="url(#blueFlameOuter)" class="flame-outer-path"/>
+                    <path d="M261 146 C261 128, 265 112, 271 98 C276 112, 273 128, 266 146 Z" fill="url(#blueFlameInner)" class="flame-inner-path"/>
+                  </g>
+                </g>
+
+                <!-- Cast Iron Pan Support Grates -->
+                <path d="M35 155 L95 155 L110 132 L122 132 L110 165 L35 165 Z" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+                <path d="M325 155 L265 155 L250 132 L238 132 L250 165 L325 165 Z" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+
+                <!-- Burner Cap & Gas Ports -->
+                <rect x="82" y="143" width="196" height="10" rx="5" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+                <!-- Gas Port Slits -->
+                <g fill="#38BDF8" id="burner-ports">
+                  <rect x="95" y="145" width="8" height="5" rx="2"/>
+                  <rect x="128" y="145" width="8" height="5" rx="2"/>
+                  <rect x="176" y="145" width="8" height="5" rx="2"/>
+                  <rect x="224" y="145" width="8" height="5" rx="2"/>
+                  <rect x="257" y="145" width="8" height="5" rx="2"/>
+                </g>
+
+                <!-- Burner Crown & Base -->
+                <path d="M76 153 L284 153 L272 178 L88 178 Z" fill="url(#metalGrad)"/>
+                <rect x="65" y="178" width="230" height="14" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+                <!-- Oven Stainless Steel Deck -->
+                <rect x="15" y="192" width="330" height="16" rx="8" fill="#1E293B"/>
+              </svg>
+            </div>
+
+            <!-- Interactive Toggle Controls: Before vs After Maintenance -->
+            <div class="mt-5">
+              <div class="grid grid-cols-2 gap-2 p-1.5 rounded-2xl bg-slate-950 border border-slate-800">
+                <button type="button" id="btn-after-maint" onclick="setFlameMode('after')" class="py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold bg-gradient-to-l from-sky-500 to-cyan-400 text-slate-950 shadow-lg transition-all">
+                  بعد الصيانة (شعلة زرقاء)
+                </button>
+                <button type="button" id="btn-before-maint" onclick="setFlameMode('before')" class="py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold text-slate-400 hover:text-orange-300 transition-all">
+                  قبل الصيانة (شعلة صفراء)
+                </button>
+              </div>
+              <p id="flame-diagnosis-note" class="mt-3 text-xs text-slate-300 leading-relaxed text-center">
+                ✅ <strong class="text-sky-400">بعد صيانة الثقة والأمانة:</strong> خليط هواء وغاز متوازن يعطي حرارة أعلى، استهلاك غاز أقل، وبدون أي اسوداد للأواني.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE ANIMATED STATS BAR -->
+  <section class="relative z-10 py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="glass-card rounded-3xl p-6 sm:p-8 grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 text-center">
+        <div class="space-y-1">
+          <div class="text-3xl sm:text-4xl font-black text-sky-400" dir="ltr">
+            +<span class="counter" data-target="4800">0</span>
+          </div>
+          <p class="text-xs sm:text-sm font-bold text-slate-300">عميل مخدوم في الرياض</p>
+        </div>
+
+        <div class="space-y-1">
+          <div class="text-3xl sm:text-4xl font-black text-orange-400">
+            <span class="counter" data-target="35">0</span> <span class="text-xl sm:text-2xl">دقيقة</span>
+          </div>
+          <p class="text-xs sm:text-sm font-bold text-slate-300">متوسط سرعة وصول الفني</p>
+        </div>
+
+        <div class="space-y-1">
+          <div class="text-3xl sm:text-4xl font-black text-emerald-400" dir="ltr">
+            <span class="counter" data-target="100">0</span>%
+          </div>
+          <p class="text-xs sm:text-sm font-bold text-slate-300">قطع غيار أصلية بضمان</p>
+        </div>
+
+        <div class="space-y-1">
+          <div class="text-3xl sm:text-4xl font-black text-cyan-300" dir="ltr">
+            24/7
+          </div>
+          <p class="text-xs sm:text-sm font-bold text-slate-300">طوارئ كشف تسريبات الغاز</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 CORE SERVICES WITH 3D SPOTLIGHT TILT -->
+  <section id="services" class="py-20 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-sky-500/10 border border-sky-400/25 text-sky-400 text-xs font-extrabold mb-3">
+          خدمات صيانة متكاملة في منزلك
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-black text-white mb-4">
+          حلول هندسية شاملة لجميع أعطال أفران الغاز والكهرباء
+        </h2>
+        <p class="text-slate-400 text-sm sm:text-base">
+          نصل إليك أينما كنت في الرياض مجهزين بأحدث أجهزة الفحص وقطع الغيار الأصلية لإنهاء الصيانة في زيارة واحدة.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Service 1 -->
+        <div class="spotlight-card glass-card rounded-3xl p-7 reveal group">
+          <div class="w-14 h-14 rounded-2xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400 mb-5 group-hover:scale-110 transition-transform">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-extrabold text-white mb-2.5 group-hover:text-sky-300 transition-colors">
+            فحص وكشف تسريبات الغاز إلكترونياً
+          </h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-5">
+            استخدام أحدث أجهزة الاستشعار الرقمية لفحص الليّات والمحابس والوصلات بدقة متناهية لحماية أسرتك ومنع أي تسريب غير مرئي.
+          </p>
+          <button onclick="quickSelectService('اشتباه تسريب غاز')" class="inline-flex items-center gap-2 text-xs font-extrabold text-sky-400 hover:text-sky-300">
+            <span>اطلب فحص أمان فوري</span>
+            <span>←</span>
+          </button>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="spotlight-card glass-card rounded-3xl p-7 reveal group">
+          <div class="w-14 h-14 rounded-2xl bg-orange-500/15 border border-orange-400/30 flex items-center justify-center text-orange-400 mb-5 group-hover:scale-110 transition-transform">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-extrabold text-white mb-2.5 group-hover:text-orange-300 transition-colors">
+            إصلاح وتنظيف الشعلات والعيون
+          </h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-5">
+            تسليك الفالات والمواسير الداخلية وإزالة الترسبات المتراكمة وضبط خليط الهواء والغاز لاستعادة الشعلة الزرقاء القوية دون دخان.
+          </p>
+          <button onclick="quickSelectService('ضعف أو اصفرار الشعلة')" class="inline-flex items-center gap-2 text-xs font-extrabold text-orange-400 hover:text-orange-300">
+            <span>احجز صيانة الشعلات</span>
+            <span>←</span>
+          </button>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="spotlight-card glass-card rounded-3xl p-7 reveal group">
+          <div class="w-14 h-14 rounded-2xl bg-cyan-500/15 border border-cyan-400/30 flex items-center justify-center text-cyan-400 mb-5 group-hover:scale-110 transition-transform">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-extrabold text-white mb-2.5 group-hover:text-cyan-300 transition-colors">
+            صيانة الأفران الكهربائية والبلت إن
+          </h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-5">
+            إصلاح واستبدال الهيتر العلوي والسفلي، التايمر، لوحات التحكم الإلكترونية والديجيتال، ومراوح توزيع الحرارة للأفران المدمجة.
+          </p>
+          <button onclick="quickSelectService('الفرن لا يسخن')" class="inline-flex items-center gap-2 text-xs font-extrabold text-cyan-400 hover:text-cyan-300">
+            <span>اطلب فني أفران كهرباء</span>
+            <span>←</span>
+          </button>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="spotlight-card glass-card rounded-3xl p-7 reveal group">
+          <div class="w-14 h-14 rounded-2xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-amber-400 mb-5 group-hover:scale-110 transition-transform">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-extrabold text-white mb-2.5 group-hover:text-amber-300 transition-colors">
+            إصلاح الإشعال الذاتي والثرموستات
+          </h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-5">
+            معالجة أعطال قداحة الإشعال الذاتي، حساسات الأمان (الثيرموكبل) التي تطفئ الشعلة فجأة، وضبط منظم الحرارة بدقة.
+          </p>
+          <button onclick="quickSelectService('عطل الإشعال الذاتي')" class="inline-flex items-center gap-2 text-xs font-extrabold text-amber-400 hover:text-amber-300">
+            <span>إصلاح الإشعال والحساسات</span>
+            <span>←</span>
+          </button>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="spotlight-card glass-card rounded-3xl p-7 reveal group">
+          <div class="w-14 h-14 rounded-2xl bg-indigo-500/15 border border-indigo-400/30 flex items-center justify-center text-indigo-400 mb-5 group-hover:scale-110 transition-transform">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v14a1 1 0 01-1 1H5a1 1 0 01-1-1V5zm4 4h8v6H8V9z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-extrabold text-white mb-2.5 group-hover:text-indigo-300 transition-colors">
+            تغيير مفصلات الأبواب والزجاج الحراري
+          </h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-5">
+            حل مشكلة ارتخاء باب الفرن وتسرب الحرارة للخارج عبر تبديل المفصلات والربلات، وتركيب زجاج حراري مزدوج مقاوم للكسر.
+          </p>
+          <button onclick="quickSelectService('باب الفرن لا يغلق جيداً')" class="inline-flex items-center gap-2 text-xs font-extrabold text-indigo-400 hover:text-indigo-300">
+            <span>إصلاح باب وزجاج الفرن</span>
+            <span>←</span>
+          </button>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="spotlight-card glass-card rounded-3xl p-7 reveal group">
+          <div class="w-14 h-14 rounded-2xl bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center text-emerald-400 mb-5 group-hover:scale-110 transition-transform">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-extrabold text-white mb-2.5 group-hover:text-emerald-300 transition-colors">
+            توفير وتركيب قطع الغيار الأصلية
+          </h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-5">
+            نوفر قطع غيار معتمدة بضمان شامل لأشهر الماركات: جليم غاز Glem Gas، أريستون Ariston، لاجيرمانيا، إلبا، ويرلبول، سامسونج، وإل جي.
+          </p>
+          <button onclick="quickSelectService('صيانة وتنظيف شامل')" class="inline-flex items-center gap-2 text-xs font-extrabold text-emerald-400 hover:text-emerald-300">
+            <span>استفسر عن قطعة غيار</span>
+            <span>←</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE SMART FAULT DIAGNOSIS & WHATSAPP BOOKING BUILDER -->
+  <section id="smart-booking" class="py-20 relative">
+    <div class="absolute inset-0 bg-gradient-to-b from-sky-950/15 via-transparent to-orange-950/10 pointer-events-none"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-orange-500/15 border border-orange-400/30 text-orange-300 text-xs font-extrabold mb-3">
+          حجز فوري في 15 ثانية
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-black text-white mb-3">
+          حدّد عطل فرنك وأرسل طلب الصيانة مباشرة
+        </h2>
+        <p class="text-slate-400 text-sm sm:text-base">
+          اختر نوع الفرن والمشكلة ومنطقتك في الرياض، وسيقوم النظام بتجهيز رسالة حجز احترافية لإرسالها فوراً لفريق الصيانة على واتساب.
+        </p>
+      </div>
+
+      <div class="glass-card rounded-3xl p-6 sm:p-10 border border-sky-400/25 reveal">
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          
+          <!-- Step Selectors (Left / Right in RTL) -->
+          <div class="lg:col-span-7 space-y-6">
+            <!-- 1. Oven Type -->
+            <div>
+              <label class="block text-sm font-extrabold text-sky-300 mb-3">1. اختر نوع الفرن:</label>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5" id="oven-type-options">
+                <button type="button" data-value="فرن غاز عادي" class="option-pill active-pill py-3 px-3 rounded-xl border text-xs sm:text-sm font-bold transition-all bg-sky-500/20 border-sky-400 text-white shadow-[0_0_15px_rgba(14,165,233,0.2)]">
+                  فرن غاز عادي
+                </button>
+                <button type="button" data-value="فرن كهربائي" class="option-pill py-3 px-3 rounded-xl border border-slate-700/80 bg-slate-900/80 text-slate-300 hover:border-sky-400/40 text-xs sm:text-sm font-bold transition-all">
+                  فرن كهربائي
+                </button>
+                <button type="button" data-value="فرن بلت إن (سطحي)" class="option-pill py-3 px-3 rounded-xl border border-slate-700/80 bg-slate-900/80 text-slate-300 hover:border-sky-400/40 text-xs sm:text-sm font-bold transition-all">
+                  فرن بلت إن (سطحي)
+                </button>
+                <button type="button" data-value="طباخ تجاري" class="option-pill py-3 px-3 rounded-xl border border-slate-700/80 bg-slate-900/80 text-slate-300 hover:border-sky-400/40 text-xs sm:text-sm font-bold transition-all">
+                  طباخ تجاري
+                </button>
+              </div>
+            </div>
+
+            <!-- 2. Fault Type -->
+            <div>
+              <label class="block text-sm font-extrabold text-sky-300 mb-3">2. ما هي المشكلة الحالية؟</label>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5" id="fault-type-options">
+                <button type="button" data-value="ضعف أو اصفرار الشعلة" class="option-pill active-pill py-3 px-3 rounded-xl border text-xs sm:text-sm font-bold transition-all bg-sky-500/20 border-sky-400 text-white shadow-[0_0_15px_rgba(14,165,233,0.2)]">
+                  ضعف أو اصفرار الشعلة
+                </button>
+                <button type="button" data-value="اشتباه تسريب غاز" class="option-pill py-3 px-3 rounded-xl border border-slate-700/80 bg-slate-900/80 text-slate-300 hover:border-orange-400/50 text-xs sm:text-sm font-bold transition-all">
+                  🚨 اشتباه تسريب غاز
+                </button>
+                <button type="button" data-value="عطل الإشعال الذاتي" class="option-pill py-3 px-3 rounded-xl border border-slate-700/80 bg-slate-900/80 text-slate-300 hover:border-sky-400/40 text-xs sm:text-sm font-bold transition-all">
+                  عطل الإشعال الذاتي
+                </button>
+                <button type="button" data-value="باب الفرن لا يغلق جيداً" class="option-pill py-3 px-3 rounded-xl border border-slate-700/80 bg-slate-900/80 text-slate-300 hover:border-sky-400/40 text-xs sm:text-sm font-bold transition-all">
+                  باب الفرن لا يغلق جيداً
+                </button>
+                <button type="button" data-value="الفرن لا يسخن" class="option-pill py-3 px-3 rounded-xl border border-slate-700/80 bg-slate-900/80 text-slate-300 hover:border-sky-400/40 text-xs sm:text-sm font-bold transition-all">
+                  الفرن لا يسخن
+                </button>
+                <button type="button" data-value="صيانة وتنظيف شامل" class="option-pill py-3 px-3 rounded-xl border border-slate-700/80 bg-slate-900/80 text-slate-300 hover:border-sky-400/40 text-xs sm:text-sm font-bold transition-all">
+                  صيانة وتنظيف شامل
+                </button>
+              </div>
+            </div>
+
+            <!-- 3. Riyadh District -->
+            <div>
+              <label class="block text-sm font-extrabold text-sky-300 mb-3">3. موقعك في الرياض:</label>
+              <div class="grid grid-cols-2 sm:grid-cols-5 gap-2" id="district-options">
+                <button type="button" data-value="شمال الرياض" class="option-pill active-pill py-2.5 px-2.5 rounded-xl border text-xs sm:text-sm font-bold transition-all bg-sky-500/20 border-sky-400 text-white">
+                  شمال الرياض
+                </button>
+                <button type="button" data-value="شرق الرياض" class="option-pill py-2.5 px-2.5 rounded-xl border border-slate-700/80 bg-slate-900/80 text-slate-300 hover:border-sky-400/40 text-xs sm:text-sm font-bold transition-all">
+                  شرق الرياض
+                </button>
+                <button type="button" data-value="غرب الرياض" class="option-pill py-2.5 px-2.5 rounded-xl border border-slate-700/80 bg-slate-900/80 text-slate-300 hover:border-sky-400/40 text-xs sm:text-sm font-bold transition-all">
+                  غرب الرياض
+                </button>
+                <button type="button" data-value="جنوب الرياض" class="option-pill py-2.5 px-2.5 rounded-xl border border-slate-700/80 bg-slate-900/80 text-slate-300 hover:border-sky-400/40 text-xs sm:text-sm font-bold transition-all">
+                  جنوب الرياض
+                </button>
+                <button type="button" data-value="وسط الرياض" class="option-pill py-2.5 px-2.5 rounded-xl border border-slate-700/80 bg-slate-900/80 text-slate-300 hover:border-sky-400/40 text-xs sm:text-sm font-bold transition-all">
+                  وسط الرياض
+                </button>
+              </div>
+            </div>
+
+            <!-- 4. Optional Customer Name -->
+            <div>
+              <label for="customer-name" class="block text-sm font-extrabold text-sky-300 mb-2">4. اسمك الكريم أو اسم الحي (اختياري):</label>
+              <input type="text" id="customer-name" placeholder="مثال: أبو محمد - حي الياسمين" class="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-slate-700 focus:border-sky-400 focus:outline-none text-white placeholder-slate-500 text-sm transition-colors" />
+            </div>
+          </div>
+
+          <!-- Live Dynamic Message Preview & Send Actions -->
+          <div class="lg:col-span-5 bg-slate-950/90 rounded-2xl p-6 border border-slate-800 space-y-5">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+              <span class="text-sm font-extrabold text-white">معاينة رسالة الحجز الفورية</span>
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-400 text-xs font-bold">جاهز للإرسال</span>
+            </div>
+
+            <!-- Estimated Technician Advice Badge -->
+            <div id="smart-advice-box" class="p-3.5 rounded-xl bg-sky-500/10 border border-sky-400/20 text-xs text-sky-200 leading-relaxed">
+              💡 <strong>تشخيص أولي:</strong> اصفرار الشعلة يدل على انسداد الفالات أو حاجة الشعلات لتنظيف وضبط الهواء؛ يتم إصلاحها في المنزل خلال 30 دقيقة.
+            </div>
+
+            <!-- Live Message Box -->
+            <div class="p-4 rounded-xl bg-slate-900 border border-slate-800 text-xs sm:text-sm text-slate-200 leading-relaxed whitespace-pre-line font-tajawal" id="whatsapp-preview-text"></div>
+
+            <!-- Primary WhatsApp Send Button -->
+            <a id="whatsapp-send-btn" href="#" target="_blank" rel="noopener" class="w-full flex items-center justify-center gap-3 py-4 px-5 rounded-2xl bg-gradient-to-l from-emerald-500 to-green-400 hover:from-emerald-400 hover:to-green-300 text-slate-950 font-black text-sm sm:text-base shadow-[0_0_30px_rgba(16,185,129,0.35)] transition-all hover:scale-[1.01]">
+              <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+              </svg>
+              <span>أرسل الطلب عبر واتساب الآن (0561408064)</span>
+            </a>
+
+            <!-- Copy Order Details Button -->
+            <button type="button" onclick="copyBookingDetails()" class="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-300 hover:text-white text-xs sm:text-sm font-bold transition-colors">
+              <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+              </svg>
+              <span>نسخ تفاصيل الطلب</span>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-STEP WORK PROCESS TIMELINE -->
+  <section id="process" class="py-20 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-sky-500/10 border border-sky-400/25 text-sky-400 text-xs font-extrabold mb-3">
+          شفافية وسرعة واحترافية
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-black text-white mb-4">
+          خطوات الصيانة الفورية في منزلك
+        </h2>
+        <p class="text-slate-400 text-sm sm:text-base">
+          نلتزم بأعلى معايير الدقة والأمانة منذ لحظة اتصالك وحتى تسليمك شهادة الضمان.
+        </p>
+      </div>
+
+      <div class="relative grid md:grid-cols-4 gap-8" id="timeline-container">
+        <!-- Animated Connecting Line (Desktop) -->
+        <div class="hidden md:block absolute top-11 right-[12%] left-[12%] h-1 bg-slate-800 rounded-full overflow-hidden">
+          <div id="timeline-progress-line" class="h-full bg-gradient-to-l from-sky-400 via-cyan-300 to-orange-500 w-0 transition-all duration-1000 ease-out"></div>
+        </div>
+
+        <!-- Step 1 -->
+        <div class="relative text-center space-y-4 reveal">
+          <div class="w-20 h-20 mx-auto rounded-3xl bg-slate-900 border-2 border-sky-400 flex items-center justify-center text-2xl font-black text-sky-400 shadow-[0_0_25px_rgba(14,165,233,0.3)] relative z-10">
+            01
+          </div>
+          <h3 class="text-lg font-extrabold text-white">تواصل عبر واتساب أو اتصال</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            اتصل على <span class="text-sky-300 font-bold" dir="ltr">0561408064</span> أو أرسل تفاصيل العطل عبر واتساب لتحديد الموعد المناسب لك فوراً.
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="relative text-center space-y-4 reveal" style="transition-delay: 120ms;">
+          <div class="w-20 h-20 mx-auto rounded-3xl bg-slate-900 border-2 border-cyan-400 flex items-center justify-center text-2xl font-black text-cyan-300 shadow-[0_0_25px_rgba(34,211,238,0.25)] relative z-10">
+            02
+          </div>
+          <h3 class="text-lg font-extrabold text-white">وصول الفني المختص لبيتك</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            يتوجه إليك أقرب فني متنقل في حيّك بالرياض خلال دقائق ومعه كافة المعدات وقطع الغيار.
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="relative text-center space-y-4 reveal" style="transition-delay: 240ms;">
+          <div class="w-20 h-20 mx-auto rounded-3xl bg-slate-900 border-2 border-amber-400 flex items-center justify-center text-2xl font-black text-amber-300 shadow-[0_0_25px_rgba(251,191,36,0.25)] relative z-10">
+            03
+          </div>
+          <h3 class="text-lg font-extrabold text-white">فحص شامل وتحديد التكلفة</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            يفحص الفني الفرن إلكترونياً ويوضح لك العطل والتكلفة النهائية بكل شفافية قبل بدء الإصلاح.
+          </p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="relative text-center space-y-4 reveal" style="transition-delay: 360ms;">
+          <div class="w-20 h-20 mx-auto rounded-3xl bg-slate-900 border-2 border-orange-500 flex items-center justify-center text-2xl font-black text-orange-400 shadow-[0_0_25px_rgba(249,115,22,0.3)] relative z-10">
+            04
+          </div>
+          <h3 class="text-lg font-extrabold text-white">تنفيذ الصيانة وتسليم الضمان</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            إتمام الصيانة واختبار قوة الشعلة ومنع التسريب أمامك مع تسليم ضمان معتمد على القطع والخدمة.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUPPORTED BRANDS MARQUEE & RIYADH COVERAGE -->
+  <section id="coverage" class="py-20 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Brands Marquee -->
+      <div class="text-center mb-10 reveal">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-sky-400">نخدم جميع الماركات العالمية</span>
+        <h2 class="text-2xl sm:text-3xl font-black text-white mt-2">
+          خبرة معتمدة في صيانة أشهر ماركات الأفران
+        </h2>
+      </div>
+
+      <div class="marquee-wrapper relative overflow-hidden py-4 mb-16 rounded-2xl bg-slate-900/60 border border-slate-800">
+        <div class="flex w-max animate-marquee gap-6 items-center">
+          <!-- Brand Items Set 1 -->
+          <div class="flex items-center gap-6 px-3">
+            <span class="px-6 py-3 rounded-xl bg-slate-950 border border-sky-500/20 text-slate-200 font-extrabold text-base whitespace-nowrap">Glem Gas • جليم غاز</span>
+            <span class="px-6 py-3 rounded-xl bg-slate-950 border border-sky-500/20 text-slate-200 font-extrabold text-base whitespace-nowrap">Ariston • أريستون</span>
+            <span class="px-6 py-3 rounded-xl bg-slate-950 border border-sky-500/20 text-slate-200 font-extrabold text-base whitespace-nowrap">La Germania • لاجيرمانيا</span>
+            <span class="px-6 py-3 rounded-xl bg-slate-950 border border-sky-500/20 text-slate-200 font-extrabold text-base whitespace-nowrap">Elba • إلبا الإيطالية</span>
+            <span class="px-6 py-3 rounded-xl bg-slate-950 border border-sky-500/20 text-slate-200 font-extrabold text-base whitespace-nowrap">Bosch • بوش</span>
+            <span class="px-6 py-3 rounded-xl bg-slate-950 border border-sky-500/20 text-slate-200 font-extrabold text-base whitespace-nowrap">Siemens • سيمنس</span>
+            <span class="px-6 py-3 rounded-xl bg-slate-950 border border-sky-500/20 text-slate-200 font-extrabold text-base whitespace-nowrap">General Electric • جنرال إلكتريك</span>
+            <span class="px-6 py-3 rounded-xl bg-slate-950 border border-sky-500/20 text-slate-200 font-extrabold text-base whitespace-nowrap">Whirlpool • ويرلبول</span>
+          </div>
+          <!-- Brand Items Set 2 (Seamless Loop) -->
+          <div class="flex items-center gap-6 px-3" aria-hidden="true">
+            <span class="px-6 py-3 rounded-xl bg-slate-950 border border-sky-500/20 text-slate-200 font-extrabold text-base whitespace-nowrap">Glem Gas • جليم غاز</span>
+            <span class="px-6 py-3 rounded-xl bg-slate-950 border border-sky-500/20 text-slate-200 font-extrabold text-base whitespace-nowrap">Ariston • أريستون</span>
+            <span class="px-6 py-3 rounded-xl bg-slate-950 border border-sky-500/20 text-slate-200 font-extrabold text-base whitespace-nowrap">La Germania • لاجيرمانيا</span>
+            <span class="px-6 py-3 rounded-xl bg-slate-950 border border-sky-500/20 text-slate-200 font-extrabold text-base whitespace-nowrap">Elba • إلبا الإيطالية</span>
+            <span class="px-6 py-3 rounded-xl bg-slate-950 border border-sky-500/20 text-slate-200 font-extrabold text-base whitespace-nowrap">Bosch • بوش</span>
+            <span class="px-6 py-3 rounded-xl bg-slate-950 border border-sky-500/20 text-slate-200 font-extrabold text-base whitespace-nowrap">Siemens • سيمنس</span>
+            <span class="px-6 py-3 rounded-xl bg-slate-950 border border-sky-500/20 text-slate-200 font-extrabold text-base whitespace-nowrap">General Electric • جنرال إلكتريك</span>
+            <span class="px-6 py-3 rounded-xl bg-slate-950 border border-sky-500/20 text-slate-200 font-extrabold text-base whitespace-nowrap">Whirlpool • ويرلبول</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Riyadh Neighborhoods Coverage -->
+      <div class="glass-card rounded-3xl p-7 sm:p-10 reveal">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-7">
+          <div>
+            <h3 class="text-xl sm:text-2xl font-black text-white">تغطية شاملة لجميع أحياء الرياض</h3>
+            <p class="text-slate-400 text-sm mt-1">فرق صيانة متنقلة متمركزة في شمال وشرق وغرب وجنوب ووسط العاصمة لخدمتك بأسرع وقت.</p>
+          </div>
+          <a href="tel:+966561408064" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-sky-500/15 border border-sky-400/35 text-sky-300 hover:bg-sky-500 hover:text-slate-950 font-extrabold text-sm transition-all shrink-0">
+            <span>اطلب أقرب فني لحيّك: <span dir="ltr">0561408064</span></span>
+          </a>
+        </div>
+
+        <div class="flex flex-wrap gap-2.5">
+          <span class="px-4 py-2 rounded-xl bg-slate-950/90 border border-slate-800 text-slate-300 text-xs sm:text-sm font-bold hover:border-sky-400/40 hover:text-sky-300 transition-colors">📍 حي الملقا</span>
+          <span class="px-4 py-2 rounded-xl bg-slate-950/90 border border-slate-800 text-slate-300 text-xs sm:text-sm font-bold hover:border-sky-400/40 hover:text-sky-300 transition-colors">📍 حي الياسمين</span>
+          <span class="px-4 py-2 rounded-xl bg-slate-950/90 border border-slate-800 text-slate-300 text-xs sm:text-sm font-bold hover:border-sky-400/40 hover:text-sky-300 transition-colors">📍 حي النرجس</span>
+          <span class="px-4 py-2 rounded-xl bg-slate-950/90 border border-slate-800 text-slate-300 text-xs sm:text-sm font-bold hover:border-sky-400/40 hover:text-sky-300 transition-colors">📍 حي العليا</span>
+          <span class="px-4 py-2 rounded-xl bg-slate-950/90 border border-slate-800 text-slate-300 text-xs sm:text-sm font-bold hover:border-sky-400/40 hover:text-sky-300 transition-colors">📍 حي الروضة</span>
+          <span class="px-4 py-2 rounded-xl bg-slate-950/90 border border-slate-800 text-slate-300 text-xs sm:text-sm font-bold hover:border-sky-400/40 hover:text-sky-300 transition-colors">📍 حي النسيم</span>
+          <span class="px-4 py-2 rounded-xl bg-slate-950/90 border border-slate-800 text-slate-300 text-xs sm:text-sm font-bold hover:border-sky-400/40 hover:text-sky-300 transition-colors">📍 حي قرطبة</span>
+          <span class="px-4 py-2 rounded-xl bg-slate-950/90 border border-slate-800 text-slate-300 text-xs sm:text-sm font-bold hover:border-sky-400/40 hover:text-sky-300 transition-colors">📍 حي ظهرة لبن</span>
+          <span class="px-4 py-2 rounded-xl bg-slate-950/90 border border-slate-800 text-slate-300 text-xs sm:text-sm font-bold hover:border-sky-400/40 hover:text-sky-300 transition-colors">📍 حي السويدي</span>
+          <span class="px-4 py-2 rounded-xl bg-slate-950/90 border border-slate-800 text-slate-300 text-xs sm:text-sm font-bold hover:border-sky-400/40 hover:text-sky-300 transition-colors">📍 حي الشفا</span>
+          <span class="px-4 py-2 rounded-xl bg-slate-950/90 border border-slate-800 text-slate-300 text-xs sm:text-sm font-bold hover:border-sky-400/40 hover:text-sky-300 transition-colors">📍 حي حطين</span>
+          <span class="px-4 py-2 rounded-xl bg-slate-950/90 border border-slate-800 text-slate-300 text-xs sm:text-sm font-bold hover:border-sky-400/40 hover:text-sky-300 transition-colors">📍 حي الرمال</span>
+          <span class="px-4 py-2 rounded-xl bg-sky-500/15 border border-sky-400/30 text-sky-300 text-xs sm:text-sm font-extrabold">+ جميع أحياء الرياض الأخرى</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS & FAQ ACCORDION -->
+  <section id="faq" class="py-20 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10">
+        
+        <!-- Customer Testimonials (5 cols) -->
+        <div class="lg:col-span-5 space-y-6 reveal">
+          <div>
+            <span class="text-xs font-extrabold text-orange-400">آراء عملائنا في الرياض</span>
+            <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">ثقة تتجدد في كل زيارة</h2>
+          </div>
+
+          <div class="glass-card rounded-2xl p-6 space-y-3 border border-slate-800">
+            <div class="flex items-center justify-between">
+              <span class="font-extrabold text-white text-sm">عبدالله القحطاني — حي النرجس</span>
+              <span class="text-amber-400 text-xs">★★★★★</span>
+            </div>
+            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+              "كان عندي فرن جليم غاز شعلته ضعيفة وفيه ريحة غاز خفيفة، تواصلت مع شركة الثقة والأمانة ووصل الفني خلال نصف ساعة، فحص بالجهاز وغير الليّ ونظف العيون وصارت الشعلة زرقاء ما شاء الله."
+            </p>
+          </div>
+
+          <div class="glass-card rounded-2xl p-6 space-y-3 border border-slate-800">
+            <div class="flex items-center justify-between">
+              <span class="font-extrabold text-white text-sm">أم فيصل — حي الروضة</span>
+              <span class="text-amber-400 text-xs">★★★★★</span>
+            </div>
+            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+              "أمانة في الشغل ونظافة في المكان، غيروا لي مفصلات باب الفرن والزجاج الداخلي في البيت بدون ما يحتاجون ينقلون الفرن، وأعطوني فاتورة وضمان."
+            </p>
+          </div>
+        </div>
+
+        <!-- Smooth FAQ Accordion (7 cols) -->
+        <div class="lg:col-span-7 space-y-5 reveal">
+          <div>
+            <span class="text-xs font-extrabold text-sky-400">الأسئلة الشائعة</span>
+            <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">كل ما يهمك قبل طلب الصيانة</h2>
+          </div>
+
+          <div class="space-y-3" id="faq-accordion">
+            <!-- FAQ 1 -->
+            <div class="faq-item glass-card rounded-2xl overflow-hidden border border-slate-800">
+              <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-right font-extrabold text-white text-sm sm:text-base hover:text-sky-300 transition-colors">
+                <span>هل تتم الصيانة داخل المنزل أم يتم نقل الفرن للورشة؟</span>
+                <span class="faq-icon text-sky-400 text-xl font-bold transition-transform duration-300">+</span>
+              </button>
+              <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 px-5">
+                <p class="pb-5 text-slate-400 text-xs sm:text-sm leading-relaxed">
+                  98% من الأعطال (تنظيف الشعلات، إصلاح الإشعال الذاتي، كشف تسريبات الغاز، تغيير المفصلات والزجاج والهيتر) تتم بالكامل داخل منزلك في نفس الزيارة دون الحاجة لنقل الفرن أو إتلاف ديكور المطبخ.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="faq-item glass-card rounded-2xl overflow-hidden border border-slate-800">
+              <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-right font-extrabold text-white text-sm sm:text-base hover:text-sky-300 transition-colors">
+                <span>هل يوجد ضمان على قطع الغيار وأعمال الصيانة؟</span>
+                <span class="faq-icon text-sky-400 text-xl font-bold transition-transform duration-300">+</span>
+              </button>
+              <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 px-5">
+                <p class="pb-5 text-slate-400 text-xs sm:text-sm leading-relaxed">
+                  نعم بالتأكيد، نركب قطع غيار أصلية ومعتمدة ونقدم لك ضماناً رسمياً يشمل القطعة المستبدلة وجودة الصيانة لضمان راحة بالك التامة.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="faq-item glass-card rounded-2xl overflow-hidden border border-slate-800">
+              <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-right font-extrabold text-white text-sm sm:text-base hover:text-sky-300 transition-colors">
+                <span>كم يستغرق وصول الفني إلى منزلي في الرياض؟</span>
+                <span class="faq-icon text-sky-400 text-xl font-bold transition-transform duration-300">+</span>
+              </button>
+              <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 px-5">
+                <p class="pb-5 text-slate-400 text-xs sm:text-sm leading-relaxed">
+                  بفضل توزيع فرقنا في شمال وشرق وغرب وجنوب الرياض، يصل الفني خلال 35 إلى 45 دقيقة في الحالات الطارئة، أو في الموعد المحدد الذي يناسبك في نفس اليوم.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="faq-item glass-card rounded-2xl overflow-hidden border border-slate-800">
+              <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-right font-extrabold text-white text-sm sm:text-base hover:text-sky-300 transition-colors">
+                <span>ماذا أفعل فوراً إذا شممت رائحة غاز في المطبخ؟</span>
+                <span class="faq-icon text-sky-400 text-xl font-bold transition-transform duration-300">+</span>
+              </button>
+              <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 px-5">
+                <p class="pb-5 text-slate-400 text-xs sm:text-sm leading-relaxed">
+                  أغلق محبس أسطوانة أو خزان الغاز الرئيسي فوراً، افتح النوافذ للتهوية، تجنب تشغيل أي مفاتيح كهربائية أو إشعال ولاعة، ثم اتصل بنا فوراً على الرقم <strong class="text-orange-400" dir="ltr">0561408064</strong> لإرسال فني طوارئ مع جهاز كشف التسريب الإلكتروني.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-800/90 bg-slate-950/90 pt-14 pb-24 sm:pb-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-10 pb-10 border-b border-slate-800/80">
+        <div class="space-y-3">
+          <h3 class="text-xl font-black text-white">شركة الثقة والأمانة</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            الخيار الأول لصيانة وتنظيف أفران الغاز والكهرباء والبلت إن بالرياض. أمان، سرعة، وقطع غيار أصلية بالضمان.
+          </p>
+        </div>
+
+        <div class="space-y-3">
+          <h4 class="text-base font-extrabold text-sky-400">روابط سريعة</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="#services" class="hover:text-white transition-colors">خدمات الصيانة</a></li>
+            <li><a href="#smart-booking" class="hover:text-white transition-colors">حجز موعد صيانة</a></li>
+            <li><a href="#process" class="hover:text-white transition-colors">خطوات العمل</a></li>
+            <li><a href="#coverage" class="hover:text-white transition-colors">أحياء الرياض والماركات</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-3">
+          <h4 class="text-base font-extrabold text-orange-400">تواصل معنا مباشرة</h4>
+          <p class="text-sm text-slate-400">الرياض - المملكة العربية السعودية</p>
+          <div class="flex flex-col gap-2 pt-1">
+            <a href="tel:+966561408064" class="text-lg font-black text-white hover:text-sky-400 transition-colors" dir="ltr">
+              📞 0561408064
+            </a>
+            <a href="https://wa.me/966561408064?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%AB%D9%82%D8%A9%20%D9%88%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%86%D8%A9%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D9%81%D8%B1%D9%86%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6" target="_blank" rel="noopener" class="text-sm font-bold text-emerald-400 hover:text-emerald-300">
+              💬 مراسلة فورية عبر واتساب
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 text-center text-xs text-slate-500">
+        © 2026 شركة الثقة والأمانة لصيانة أفران الغاز والكهرباء بالرياض — جميع الحقوق محفوظة.
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING MAGNETIC ACTION BUTTONS (Bottom-Right) -->
+  <div class="fixed bottom-5 right-5 z-50 flex flex-col gap-3">
+    <!-- Floating Phone Call Button -->
+    <a href="tel:+966561408064" aria-label="اتصال مباشر 0561408064" class="relative pulse-ring w-14 h-14 rounded-full bg-gradient-to-br from-orange-500 to-amber-500 text-white flex items-center justify-center shadow-[0_10px_25px_rgba(249,115,22,0.5)] hover:scale-110 transition-transform">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+      </svg>
+    </a>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/966561408064?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%AB%D9%82%D8%A9%20%D9%88%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%86%D8%A9%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D9%81%D8%B1%D9%86%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6" target="_blank" rel="noopener" aria-label="واتساب 0561408064" class="relative pulse-ring w-14 h-14 rounded-full bg-gradient-to-br from-emerald-500 to-green-400 text-slate-950 flex items-center justify-center shadow-[0_10px_25px_rgba(16,185,129,0.5)] hover:scale-110 transition-transform">
+      <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+      </svg>
+    </a>
+  </div>
+
+  <!-- INTERACTIVE JAVASCRIPT ENGINE -->
+  <script>
+    // 1. Scroll Progress Bar & Timeline Line Animation
+    const scrollProgress = document.getElementById('scroll-progress');
+    const timelineLine = document.getElementById('timeline-progress-line');
+    const timelineContainer = document.getElementById('timeline-container');
+
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      scrollProgress.style.width = scrollPercent + '%';
+
+      // Trigger timeline progress line when visible
+      if (timelineContainer && timelineLine) {
+        const rect = timelineContainer.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.8) {
+          timelineLine.style.width = '100%';
+        }
+      }
+    });
+
+    // 2. Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // 3. Interactive SVG Gas Flame Mode Switcher (Before vs After Maintenance)
+    function setFlameMode(mode) {
+      const btnAfter = document.getElementById('btn-after-maint');
+      const btnBefore = document.getElementById('btn-before-maint');
+      const statusBadge = document.getElementById('flame-status-badge');
+      const statusText = document.getElementById('flame-status-text');
+      const ambientGlow = document.getElementById('burner-ambient-glow');
+      const diagnosisNote = document.getElementById('flame-diagnosis-note');
+      const burnerPorts = document.getElementById('burner-ports');
+      const flameJets = document.querySelectorAll('.flame-jet');
+      const outerPaths = document.querySelectorAll('.flame-outer-path');
+      const innerPaths = document.querySelectorAll('.flame-inner-path');
+
+      if (mode === 'after') {
+        // Button styles
+        btnAfter.className = "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold bg-gradient-to-l from-sky-500 to-cyan-400 text-slate-950 shadow-lg transition-all";
+        btnBefore.className = "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold text-slate-400 hover:text-orange-300 transition-all";
+
+        // Status & Glow
+        statusBadge.className = "inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold bg-sky-500/20 text-sky-300 border border-sky-400/30 transition-all";
+        statusText.textContent = "احتراق مثالي 100% — آمن";
+        ambientGlow.className = "absolute bottom-8 w-56 h-40 rounded-full bg-sky-500/30 blur-3xl transition-colors duration-500";
+        burnerPorts.setAttribute('fill', '#38BDF8');
+
+        // Flame Gradients & Animations
+        flameJets.forEach(jet => {
+          jet.classList.remove('flame-yellow-anim');
+          jet.classList.add('flame-blue-anim');
+        });
+        outerPaths.forEach(p => p.setAttribute('fill', 'url(#blueFlameOuter)'));
+        innerPaths.forEach(p => p.setAttribute('fill', 'url(#blueFlameInner)'));
+
+        diagnosisNote.innerHTML = '✅ <strong class="text-sky-400">بعد صيانة الثقة والأمانة:</strong> خليط هواء وغاز متوازن يعطي حرارة أعلى، استهلاك غاز أقل، وبدون أي اسوداد للأواني.';
+      } else {
+        // Button styles
+        btnBefore.className = "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold bg-gradient-to-l from-orange-500 to-amber-400 text-slate-950 shadow-lg transition-all";
+        btnAfter.className = "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold text-slate-400 hover:text-sky-300 transition-all";
+
+        // Status & Glow
+        statusBadge.className = "inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold bg-orange-500/20 text-orange-300 border border-orange-400/30 transition-all";
+        statusText.textContent = "احتراق غير مكتمل — يحتاج صيانة";
+        ambientGlow.className = "absolute bottom-8 w-56 h-40 rounded-full bg-orange-500/30 blur-3xl transition-colors duration-500";
+        burnerPorts.setAttribute('fill', '#F97316');
+
+        // Flame Gradients & Animations
+        flameJets.forEach(jet => {
+          jet.classList.remove('flame-blue-anim');
+          jet.classList.add('flame-yellow-anim');
+        });
+        outerPaths.forEach(p => p.setAttribute('fill', 'url(#yellowFlameOuter)'));
+        innerPaths.forEach(p => p.setAttribute('fill', 'url(#yellowFlameInner)'));
+
+        diagnosisNote.innerHTML = '⚠️ <strong class="text-orange-400">قبل الصيانة (شعلة صفراء متقطعة):</strong> انسداد الفالات يسبب ضعف الحرارة، تسويد القدور، واحتمال تسرب أول أكسيد الكربون.';
+      }
+    }
+
+    // 4. IntersectionObserver for Scroll Reveal & Live Counters
+    const revealElements = document.querySelectorAll('.reveal');
+    const counters = document.querySelectorAll('.counter');
+    let countersStarted = false;
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    revealElements.forEach(el => observer.observe(el));
+
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !countersStarted) {
+          countersStarted = true;
+          counters.forEach(counter => {
+            const target = +counter.getAttribute('data-target');
+            const duration = 1800;
+            const stepTime = 20;
+            const steps = duration / stepTime;
+            const increment = target / steps;
+            let current = 0;
+
+            const timer = setInterval(() => {
+              current += increment;
+              if (current >= target) {
+                counter.textContent = target.toLocaleString('en-US');
+                clearInterval(timer);
+              } else {
+                counter.textContent = Math.floor(current).toLocaleString('en-US');
+              }
+            }, stepTime);
+          });
+        }
+      });
+    }, { threshold: 0.3 });
+
+    if (counters.length > 0) {
+      counterObserver.observe(counters[0].parentElement.parentElement);
+    }
+
+    // 5. 3D Spotlight Tilt Cards
+    document.querySelectorAll('.spotlight-card').forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        card.style.setProperty('--mouse-x', `${x}px`);
+        card.style.setProperty('--mouse-y', `${y}px`);
+
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+        const rotateX = ((y - centerY) / centerY) * -4;
+        const rotateY = ((x - centerX) / centerX) * 4;
+        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-4px)`;
+      });
+
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px)';
+      });
+    });
+
+    // 6. Interactive Smart Fault Diagnosis & WhatsApp Booking Builder
+    const bookingState = {
+      ovenType: 'فرن غاز عادي',
+      faultType: 'ضعف أو اصفرار الشعلة',
+      district: 'شمال الرياض',
+      customerName: ''
+    };
+
+    const faultAdviceMap = {
+      'ضعف أو اصفرار الشعلة': '💡 <strong>تشخيص أولي:</strong> اصفرار الشعلة يدل على انسداد الفالات أو حاجة الشعلات لتنظيف وضبط خليط الهواء؛ يتم إصلاحها في المنزل خلال 30 دقيقة.',
+      'اشتباه تسريب غاز': '🚨 <strong>تنبيه أمان عاجل:</strong> يُرجى إغلاق محبس الغاز الرئيسي وتهوية المطبخ فوراً؛ سنرسل لك فني طوارئ مزود بجهاز كشف التسريب الإلكتروني.',
+      'عطل الإشعال الذاتي': '⚡ <strong>تشخيص أولي:</strong> غالباً ما يكون السبب تلف شمعة الإشعال أو دائرة القداحة؛ نوفر القطعة الأصلية ونستبدلها فوراً في منزلك.',
+      'باب الفرن لا يغلق جيداً': '🚪 <strong>تشخيص أولي:</strong> ارتخاء مفصلات الباب أو تلف الجوان الحراري يسبب تسرب الحرارة؛ يتم تبديل المفصلات بقطع أصلية لإحكام الإغلاق.',
+      'الفرن لا يسخن': '🔥 <strong>تشخيص أولي:</strong> قد يكون العطل في الثرموستات أو الهيتر أو صمام الغاز؛ يقوم الفني بفحص الدائرة وتحديد القطعة بدقة قبل الإصلاح.',
+      'صيانة وتنظيف شامل': '✨ <strong>باقة الأمان الشاملة:</strong> تشمل تنظيف جميع العيون، فحص التسريبات إلكترونياً، ضبط الشعلة الزرقاء، وفحص المفصلات والفرن بالكامل.'
+    };
+
+    function updateBookingPreview() {
+      const nameLine = bookingState.customerName.trim()
+        ? `• الاسم / الحي: ${bookingState.customerName.trim()}\n`
+        : '';
+
+      const message =
+`السلام عليكم شركة الثقة والأمانة، أرغب في حجز موعد صيانة فرن في الرياض:
+• نوع الفرن: ${bookingState.ovenType}
+• المشكلة الحالية: ${bookingState.faultType}
+• المنطقة: ${bookingState.district}
+${nameLine}يرجى التواصل لتأكيد موعد زيارة الفني.`;
+
+      document.getElementById('whatsapp-preview-text').textContent = message;
+      document.getElementById('smart-advice-box').innerHTML = faultAdviceMap[bookingState.faultType] || '';
+
+      const encoded = encodeURIComponent(message);
+      document.getElementById('whatsapp-send-btn').href = `https://wa.me/966561408064?text=${encoded}`;
+    }
+
+    function setupPillGroup(containerId, stateKey) {
+      const container = document.getElementById(containerId);
+      if (!container) return;
+      const buttons = container.querySelectorAll('.option-pill');
+
+      buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          buttons.forEach(b => {
+            b.className = "option-pill py-3 px-3 rounded-xl border border-slate-700/80 bg-slate-900/80 text-slate-300 hover:border-sky-400/40 text-xs sm:text-sm font-bold transition-all";
+          });
+          btn.className = "option-pill active-pill py-3 px-3 rounded-xl border text-xs sm:text-sm font-bold transition-all bg-sky-500/20 border-sky-400 text-white shadow-[0_0_15px_rgba(14,165,233,0.2)]";
+          bookingState[stateKey] = btn.getAttribute('data-value');
+          updateBookingPreview();
+        });
+      });
+    }
+
+    setupPillGroup('oven-type-options', 'ovenType');
+    setupPillGroup('fault-type-options', 'faultType');
+    setupPillGroup('district-options', 'district');
+
+    document.getElementById('customer-name').addEventListener('input', (e) => {
+      bookingState.customerName = e.target.value;
+      updateBookingPreview();
+    });
+
+    // Quick Select from Service Cards
+    function quickSelectService(faultName) {
+      const faultContainer = document.getElementById('fault-type-options');
+      const buttons = faultContainer.querySelectorAll('.option-pill');
+      buttons.forEach(btn => {
+        if (btn.getAttribute('data-value') === faultName) {
+          btn.click();
+        }
+      });
+      document.getElementById('smart-booking').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Copy Booking Details with Fallback & Toast
+    function copyBookingDetails() {
+      const text = document.getElementById('whatsapp-preview-text').textContent;
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast('تم نسخ تفاصيل الطلب بنجاح! يمكنك لصقها في أي مكان.');
+      } catch (err) {
+        showToast('تعذر النسخ التلقائي، يمكنك إرسال الطلب عبر واتساب مباشرة.');
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('opacity-0', '-translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      setTimeout(() => {
+        toast.classList.add('opacity-0', '-translate-y-4');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 3000);
+    }
+
+    // Initialize preview on load
+    updateBookingPreview();
+
+    // 7. Smooth FAQ Accordion
+    document.querySelectorAll('.faq-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const content = item.querySelector('.faq-content');
+        const icon = item.querySelector('.faq-icon');
+        const isOpen = content.style.maxHeight && content.style.maxHeight !== '0px';
+
+        // Close all other items
+        document.querySelectorAll('.faq-content').forEach(c => c.style.maxHeight = '0px');
+        document.querySelectorAll('.faq-icon').forEach(i => {
+          i.textContent = '+';
+          i.style.transform = 'rotate(0deg)';
+        });
+
+        if (!isOpen) {
+          content.style.maxHeight = content.scrollHeight + 'px';
+          icon.textContent = '−';
+          icon.style.transform = 'rotate(180deg)';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
